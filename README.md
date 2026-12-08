@@ -91,22 +91,21 @@ const shashank = {
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shashanknigam27&show_icons=true&hide_border=true&theme=default&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=shashanknigam27&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShashankNigam27&show_icons=true&hide_border=true&theme=default&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ShashankNigam27&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shashanknigam27&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ShashankNigam27&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR-LEETCODE-ID?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+  <img src="https://leetcard.jacoblin.cool/xSKlavL7hP?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
 </p>
 
 ---
 
 <div align="center">
 
-**Currently building:** a Job Application Tracker API (Node.js, PostgreSQL, JWT auth, Redis job queue). Follow along in my repos.
 
 </div>
