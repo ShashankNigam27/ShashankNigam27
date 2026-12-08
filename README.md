@@ -106,8 +106,4 @@ const shashank = {
 
 ---
 
-<div align="center">
 
-**Currently building:** a Job Application Tracker API (Node.js, PostgreSQL, JWT auth, Redis job queue). Follow along in my repos.
-
-</div>
