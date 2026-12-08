@@ -8,9 +8,8 @@
 
 <p>
   <a href="mailto:nigamshashank27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-ID"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/shashanknigam"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://linkedin.com/in/ShashankNigam27"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/xSKlavL7hP/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <img src="https://komarev.com/ghpvc/?username=shashanknigam27&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
@@ -106,4 +105,8 @@ const shashank = {
 
 ---
 
+<div align="center">
 
+**Currently building:** a Job Application Tracker API (Node.js, PostgreSQL, JWT auth, Redis job queue). Follow along in my repos.
+
+</div>
