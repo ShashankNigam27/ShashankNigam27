@@ -2,13 +2,13 @@
 
 # Hi, I'm Shashank Nigam
 
-<a href="https://github.com/shashanknigam27">
+<a href="https://github.com/ShashankNigam27">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Backend-Focused+Full-Stack+Developer;Node.js+%7C+Express+%7C+PostgreSQL+%7C+React;250%2B+LeetCode+%7C+400%2B+CodeChef+problems;HACKSAGON+2026+Finalist" alt="Typing intro" />
 </a>
 
 <p>
   <a href="mailto:nigamshashank27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/shashanknigam27"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/shashanknigam2712"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/xSKlavL7hP/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <img src="https://komarev.com/ghpvc/?username=shashanknigam27&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
