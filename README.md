@@ -84,7 +84,7 @@ const shashank = {
 ## Achievements
 
 - **HACKSAGON 2026 Finalist**, ABV-IIITM Gwalior (NoteStack)
-- **250+** problems solved on LeetCode, **400+** on CodeChef; regular contest participant
+- **300+** problems solved on LeetCode, **400+** on CodeChef; regular contest participant
 
 ---
 
