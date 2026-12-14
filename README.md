@@ -3,7 +3,7 @@
 # Hi, I'm Shashank Nigam
 
 <a href="https://github.com/ShashankNigam27">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Backend-Focused+Full-Stack+Developer;Node.js+%7C+Express+%7C+PostgreSQL+%7C+React;250%2B+LeetCode+%7C+400%2B+CodeChef+problems;HACKSAGON+2026+Finalist" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Backend-Focused+Full-Stack+Developer;Node.js+%7C+Express+%7C+PostgreSQL+%7C+React;300%2B+LeetCode+%7C+400%2B+CodeChef+problems;HACKSAGON+2026+Finalist" alt="Typing intro" />
 </a>
 
 <p>
